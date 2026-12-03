@@ -1,5 +1,5 @@
 
-# codex-projects-standards
+# AI-projects-standards
 
 Personal software project standards, documentation scaffolds, and agent instructions for coding agents.
 
